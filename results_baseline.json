@@ -1,0 +1,9 @@
+{
+    "model_type": "Baseline",
+    "dataset": "AG_News (Subset)",
+    "results": {
+        "accuracy": 0.93,
+        "macro_f1": 0.9280882993579159,
+        "weighted_f1": 0.9298563572700282
+    }
+}

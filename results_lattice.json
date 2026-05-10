@@ -1,0 +1,9 @@
+{
+    "model_type": "Lattice",
+    "dataset": "AG_News (Subset)",
+    "results": {
+        "accuracy": 0.9245,
+        "macro_f1": 0.9222702008990986,
+        "weighted_f1": 0.9241972937911074
+    }
+}
